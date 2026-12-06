@@ -1,22 +1,21 @@
 # Hi, I'm Hiba
 
-I build projects in **applied AI, data engineering, and software development**. My portfolio explores how machine learning and practical applications can help with document analysis, image recognition, and data-driven workflows.
+**Engineering student at ENSAM Rabat** interested in applied AI, computer vision, data engineering, and scientific computing.
 
-## Featured public projects
+I build practical software and data projects, with a focus on clear methods, useful interfaces, and honest evaluation.
 
-| Project | Focus | Technologies |
+## Featured projects
+
+| Project | Focus | Tools |
 | --- | --- | --- |
-| [Arabic Handwritten Character Recognition](https://github.com/Hiba-mous/arabic-handwritten-character-recognition) | Recognizing 28 Arabic letters through a drawing and image-upload interface | Python, TensorFlow/Keras, Streamlit, OpenCV |
-| [Food Recommendation Desktop App](https://github.com/Hiba-mous/Recommendation-systemOfFood) | Meal browsing, recipe information, and a recommendation prototype | Java, JavaFX, MongoDB |
-
-## Other project experience
-
-- **AI Internship Assistant:** CV analysis, internship matching, and application-document generation using FastAPI, Next.js, and AI services.
-- **Data extraction and geospatial workflows:** PDF/OCR processing, structured data, and PostgreSQL/PostGIS.
-- **Port container management:** backend services for containers, vessels, and operational records using Spring Boot.
-
-Some project source remains private. Public repositories describe their implementation, setup, and current limitations.
+| [Arabic Letter Clustering](https://github.com/Hiba-mous/arabic-letter-clustering) | Compare unsupervised methods for visual groups in handwritten Arabic characters | Python, scikit-learn, Streamlit, HOG/PCA |
+| [Earth Explorer](https://github.com/Hiba-mous/earth-explorer) | Explore clusters in EuroSAT satellite imagery | Python, scikit-learn, Streamlit, UMAP |
+| [Eye Tracking Webcam](https://github.com/Hiba-mous/eye-tracking-webcam) | Estimate gaze after webcam-based calibration | Python, MediaPipe, OpenCV, regression |
+| [Arabic Handwritten Character Recognition](https://github.com/Hiba-mous/arabic-handwritten-character-recognition) | Recognize 28 Arabic letters from drawings or uploaded images | Python, TensorFlow/Keras, Streamlit, OpenCV |
+| [Food Recommendation Desktop App](https://github.com/Hiba-mous/Recommendation-systemOfFood) | Browse meals and explore a recommendation prototype | Java, JavaFX, MongoDB |
 
 ## Technical interests
 
-Computer vision · Applied machine learning · Data pipelines · Backend development
+Scientific software · Computer vision · Applied machine learning · Data pipelines · Backend development
+
+I aim to make my project code, setup instructions, and limitations clear so others can understand and reproduce the work.
